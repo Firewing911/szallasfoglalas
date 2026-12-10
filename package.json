@@ -1,0 +1,42 @@
+{
+  "name": "szallasfoglalas-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Szállásfoglalás REST API (Express, TypeScript, TypeORM, PostgreSQL, Redis)",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "prestart": "npm run build",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "bcrypt": "",
+    "cors": "",
+    "dotenv": "",
+    "express": "",
+    "handlebars": "",
+    "ioredis": "",
+    "jsonwebtoken": "",
+    "nodemailer": "",
+    "pg": "",
+    "pino": "",
+    "pino-pretty": "",
+    "reflect-metadata": "",
+    "typeorm": ""
+  },
+  "devDependencies": {
+    "@types/bcrypt": "",
+    "@types/cors": "",
+    "@types/express": "",
+    "@types/jsonwebtoken": "",
+    "@types/node": "",
+    "@types/nodemailer": "",
+    "tsx": "",
+    "typescript": ""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
